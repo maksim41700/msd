@@ -160,3 +160,6 @@ List<Id> accountIds = new List<Id>(
     new Map<Id, Account>([SELECT Id FROM Account]).keySet()
 );
 AccountController.updateAvgCaseResolution(accountIds);
+
+String mobile = '+809677788846';
+System.debug('Token: ' + CTPersonController.getToken(mobile));
