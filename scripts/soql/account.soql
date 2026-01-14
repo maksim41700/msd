@@ -19,3 +19,5 @@ SELECT Id, Name, (SELECT Id, Name FROM Contacts) FROM Account WHERE Id IN (SELEC
 -- get all layout assignment for system admin Profile
 
 SELECT Id, Layout.Name, Profile.Name FROM LayoutAssignment WHERE Profile.Name = 'System Administrator'
+
+SELECT COUNT(Id) FROM Account
