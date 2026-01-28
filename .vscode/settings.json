@@ -7,7 +7,7 @@
   },
 
   // Salesforce / Apex
-  "salesforcedx-vscode-apex.java.home": "C:\\Program Files\\Java\\jdk-17",
+  "salesforcedx-vscode-apex.java.home": "/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home",
   "salesforcedx-vscode-core.retrieve-test-code-coverage": true,
   "salesforcedx-vscode-apex.pmd.enabled": true,
   "salesforcedx-vscode-apex.pmd.rulesets": [
@@ -57,5 +57,6 @@
     {
       "text": "Use single quotes for strings."
     }
-  ]
+  ],
+  "xml.preferences.showSchemaDocumentationType": "none"
 }
