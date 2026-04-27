@@ -57,5 +57,6 @@
     {
       "text": "Use single quotes for strings."
     }
-  ]
+  ],
+  "xml.preferences.showSchemaDocumentationType": "none"
 }
