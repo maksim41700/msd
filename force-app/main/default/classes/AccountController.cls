@@ -22,15 +22,11 @@ public with sharing class AccountController {
             Integer totalCases = 0;
             for (Case caseObj : acc.Cases) {
                 totalCases++;
-                totalDays += caseObj.CreatedDate.date()
-                    .daysBetween(caseObj.ClosedDate.date());
+                totalDays += caseObj.CreatedDate.date().daysBetween(caseObj.ClosedDate.date());
             }
             Decimal resolutionDays = totalDays / totalCases;
             accsToUpdate.add(
-                new Account(
-                    Id = acc.Id,
-                    Avg_Case_Resolution_Days__c = resolutionDays
-                )
+                new Account(Id = acc.Id, Avg_Case_Resolution_Days__c = resolutionDays)
             );
         }
         Database.update(accsToUpdate);

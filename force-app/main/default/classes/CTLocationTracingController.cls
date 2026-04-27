@@ -16,9 +16,7 @@ public with sharing class CTLocationTracingController {
         ];
     }
 
-    public static List<Location_Tracing__c> getLocationsByPersonIds(
-        Set<Id> personIds
-    ) {
+    public static List<Location_Tracing__c> getLocationsByPersonIds(Set<Id> personIds) {
         return [
             SELECT Id, Person__c, Location__c
             FROM Location_Tracing__c
@@ -27,9 +25,7 @@ public with sharing class CTLocationTracingController {
         ];
     }
 
-    public static List<Location_Tracing__c> getLocationsByLocationIds(
-        Set<Id> locationIds
-    ) {
+    public static List<Location_Tracing__c> getLocationsByLocationIds(Set<Id> locationIds) {
         return [
             SELECT Id, Person__c, Location__c
             FROM Location_Tracing__c
@@ -59,13 +55,9 @@ public with sharing class CTLocationTracingController {
         Map<Id, Set<Id>> personIdsByLocationId = new Map<Id, Set<Id>>();
         for (Location_Tracing__c currentTrace : currentLocationTraces) {
             if (!personIdsByLocationId.containsKey(currentTrace.Location__c)) {
-                personIdsByLocationId.put(
-                    currentTrace.Location__c,
-                    new Set<Id>()
-                );
+                personIdsByLocationId.put(currentTrace.Location__c, new Set<Id>());
             }
-            personIdsByLocationId.get(currentTrace.Location__c)
-                .add(currentTrace.Person__c);
+            personIdsByLocationId.get(currentTrace.Location__c).add(currentTrace.Person__c);
         }
         for (Location_Tracing__c locationTrace : locationTraces) {
             if (
