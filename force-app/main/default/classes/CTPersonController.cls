@@ -71,7 +71,7 @@ public with sharing class CTPersonController {
             SELECT Health_Status__c, COUNT(Id) NumberOfPerson
             FROM Person__c
             GROUP BY Health_Status__c
-        ]) {
+        ])    {
             String healthStatus = String.valueOf(ar.get('Health_Status__c'));
             Integer count = Integer.valueOf(ar.get('NumberOfPerson'));
             numberOfPersonByHealthStatus.put(healthStatus, count);
